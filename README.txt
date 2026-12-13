@@ -115,3 +115,5 @@ CATATAN AUDIO
 Durasi audio 77,27 detik. Vokal masuk sekitar detik 3,8, bagian yang
 berulang ada di sekitar detik 16 dan 44, bagian terpadat antara 30-58.
 Waktu di lyrics.js mengikuti angka-angka ini dan boleh diubah.
+
+maaf jika masih kurang pas ]
