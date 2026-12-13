@@ -2,6 +2,8 @@ THE CURE - pemutar lirik yang mengikuti audio
 =============================================
 
 CARA MENJALANKAN
+
+jika ingin clone tolong tag ya @liivayyy_ ditiktok hehe
 ----------------
 
 anuuu nu 
