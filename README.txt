@@ -4,8 +4,7 @@ THE CURE - pemutar lirik yang mengikuti audio
 CARA MENJALANKAN
 ----------------
 
-Windows: klik dua kali start.bat.
-
+anuuu nu 
 Cara lain:
  
 
