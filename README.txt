@@ -90,15 +90,6 @@ KONTROL
 
 Perintah di Console browser (F12):
 
-  TheCure.cues()         lihat daftar waktu lirik
-  TheCure.seek(20)       lompat ke detik 20
-  TheCure.play()         play atau pause
-  TheCure.replay()       ulang dari awal
-  TheCure.editor()       buka editor
-  TheCure.reset()        kembali ke lirik dari lyrics.js
-  TheCure.viz()          lihat energi, bass, beat, dan estimasi BPM
-  TheCure.renderAt(20)   paksa tampil lirik di detik 20 (tanpa audio)
-
 EDITOR LIRIK
 ------------
 
